@@ -67,13 +67,19 @@ A consumer that applies four-field validation to every line rejects valid V25 hi
 
 My successful actual-dataset GitHub Actions result supplies the archive-consistency status recorded here. The uploaded benchmark reports separately record release counts and benchmark outcomes. This document's reader tests are not a fresh scan of the complete original archive.
 
-My published gzip SHA-256 is:
+My published raw SHA-256 is:
 
 ```text
 aeaf109f5706849b6ec01b975f15ec9bdbb90fa046205ade2afe6898fb35b0c1
 ```
 
-A digest comparison establishes a match to the supplied reference. Authenticating who supplied that reference is a separate trust question. No raw-file digest or workflow permalink is invented here.
+My published gzip SHA-256 is:
+
+```text
+26a4787739570e52879e0f9985bb1bc2601daa61df612ca1b08f2682860b9c07
+```
+
+A digest comparison establishes a match to the supplied reference. Authenticating who supplied that reference is a separate trust question. No workflow permalink is invented here.
 
 ### 2.2 Decimal size convention
 
@@ -598,7 +604,8 @@ python scripts/verify.py \
   --expected-gz-bytes 19785162 \
   --expected-lines 500002 \
   --expected-four-field-records 348722 \
-  --expected-gz-sha256 aeaf109f5706849b6ec01b975f15ec9bdbb90fa046205ade2afe6898fb35b0c1 \
+  --expected-raw-sha256 aeaf109f5706849b6ec01b975f15ec9bdbb90fa046205ade2afe6898fb35b0c1 \
+  --expected-gz-sha256 26a4787739570e52879e0f9985bb1bc2601daa61df612ca1b08f2682860b9c07 \
   --report local_verification.json
 ```
 

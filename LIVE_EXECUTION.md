@@ -8,7 +8,8 @@
 README.md describes the verifiable public archive:
 - 500,002 total lines = 348,722 four-field + 151,280 hit lines
 - 1,147,108,255 raw bytes / 19,785,162 gz bytes
-- Gzip SHA-256: `aeaf109f5706849b6ec01b975f15ec9bdbb90fa046205ade2afe6898fb35b0c1`
+- Raw SHA-256: `aeaf109f5706849b6ec01b975f15ec9bdbb90fa046205ade2afe6898fb35b0c1`
+- Gzip SHA-256: `26a4787739570e52879e0f9985bb1bc2601daa61df612ca1b08f2682860b9c07`
 - Text remains data during loading.
 
 This file describes what actually ran on my phone, in a-Shell,
@@ -235,7 +236,7 @@ If it is a totally new domain with no similar hash, first time it records, secon
 
 Yoihenba Sougaijam. `LIVE_EXECUTION.md` — Live a-Shell execution logs for http://b.yoihen Alive DVD.
 V22 live clicks at 44,745 lines / 104,440,590 bytes. V24 live expansion 282,717 -> 412,972, written 130,255, 483,386,040 -> 791,094,565 bytes, queue_after 0, clean 0 pollution, utc_anchor 2026-05-11T14:46:13.872Z.
-Companion to http://README.md RECURSIVE SELF-REWRITING DATA ONLY V25 archive, SHA-256 `aeaf109f5706849b6ec01b975f15ec9bdbb90fa046205ade2afe6898fb35b0c1`.
+Companion to http://README.md RECURSIVE SELF-REWRITING DATA ONLY V25 archive, raw SHA-256 `aeaf109f5706849b6ec01b975f15ec9bdbb90fa046205ade2afe6898fb35b0c1`.
 
 **Soli Deo Gloria** — Author Yoihenba Sougaijam — http://b.yoihen Alive DVD V25 500002 BEYOND RECURSIVE SELF-REWRITING DATA ONLY — Imphal, Manipur
 

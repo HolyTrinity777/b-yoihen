@@ -67,15 +67,18 @@ I keep each measurement attached to its actual input, workflow run, commit, and 
 
 ## 2. Artifact identities and integrity
 
-### 2.1 My published V25 gzip digest
+### 2.1 My published V25 digests
 
 ```text
-File:   b.yoihen.gz
-Bytes:  19785162
-SHA256: aeaf109f5706849b6ec01b975f15ec9bdbb90fa046205ade2afe6898fb35b0c1
+File:        b.yoihen (raw, decompressed)
+Bytes:       1147108255
+Raw SHA256:  aeaf109f5706849b6ec01b975f15ec9bdbb90fa046205ade2afe6898fb35b0c1
+File:        b.yoihen.gz
+Bytes:       19785162
+Gzip SHA256: 26a4787739570e52879e0f9985bb1bc2601daa61df612ca1b08f2682860b9c07
 ```
 
-This is my published archive reference, carried with my actual-dataset verification result. I do not substitute it for the raw-file digest or the hashes of historical proof reports. I do not invent an unpublished raw SHA-256 or a workflow-run URL.
+These are my published archive references, carried with my actual-dataset verification result. The raw digest and the gzip digest identify different byte streams; I do not substitute one for the other, or for the hashes of historical proof reports. I do not invent a workflow-run URL.
 
 Comparing a file with this digest establishes a byte match to the reference obtained. Authentication of the reference's publisher and independent capture attestation are separate questions.
 
@@ -434,7 +437,8 @@ python scripts/verify.py \
   --expected-gz-bytes 19785162 \
   --expected-lines 500002 \
   --expected-four-field-records 348722 \
-  --expected-gz-sha256 aeaf109f5706849b6ec01b975f15ec9bdbb90fa046205ade2afe6898fb35b0c1 \
+  --expected-raw-sha256 aeaf109f5706849b6ec01b975f15ec9bdbb90fa046205ade2afe6898fb35b0c1 \
+  --expected-gz-sha256 26a4787739570e52879e0f9985bb1bc2601daa61df612ca1b08f2682860b9c07 \
   --report local_verification.json
 ```
 
