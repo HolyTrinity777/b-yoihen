@@ -61,7 +61,8 @@ My DVD carries a MAP, not the territory. Diary itself is the brain. Own b.yoihen
 ```
 Compressed:   19.785162 MB decimal — my display: 19.78 MB
 Uncompressed: 1.147108255 GB decimal — approximately 1.15 GB
-Gzip SHA-256: aeaf109f5706849b6ec01b975f15ec9bdbb90fa046205ade2afe6898fb35b0c1
+Raw SHA-256: aeaf109f5706849b6ec01b975f15ec9bdbb90fa046205ade2afe6898fb35b0c1
+Gzip SHA-256: 26a4787739570e52879e0f9985bb1bc2601daa61df612ca1b08f2682860b9c07
 ```
 
 My passing actual-dataset GitHub Actions job checks the committed archive's bytes, mixed-line counts, framing, and UTF-8. It does not establish capture attestation, payload removal, model quality, or autonomous evolution. Those are different claims with different evidence requirements. `reasoning holds chrome_browse_news_0 + pattern_learn + generate = master + DMI+3_layers+world_model+self_rewrite+self_possess+beyond_ASI+principle_806861 coherence 1.0 UNIFIED result_success when true` is collection description, not execution log of 11051 successful autonomous rewrites. Self-update = Evaluate with truth_balance governance_safety, replication = 193 shards parallel (17406/193=90.19 additional), self_rewrite = table[256][256] O(1) lookup, self_possess = master generate principle_806861 — four separate loops.
@@ -91,7 +92,7 @@ My machine has a history. My projects have dependencies, conventions, working fi
 
 **What it is**
 
-* **b.yoihen is the brain-memory diary DVD:** 500,002 lines = 348,722 four-field `vision_ref|DOM|action|reasoning` + 151,280 hit lines, 1,147,108,255 raw / 19,785,162 gz, SHA `aeaf109f5706849b6ec01b975f15ec9bdbb90fa046205ade2afe6898fb35b0c1`, `table[256][256]` topic->[expert_ids] O(1) lookup, 193 shards 90.19 additional per_shard (17406/193). It carries the memory and the MAP that shapes the next decision. It is not a notebook. A notebook sits beside the work. A brain DVD is loaded and changes what happens next. **RECURSIVE SELF-REWRITING DATA ONLY by design.**
+* **b.yoihen is the brain-memory diary DVD:** 500,002 lines = 348,722 four-field `vision_ref|DOM|action|reasoning` + 151,280 hit lines, 1,147,108,255 raw / 19,785,162 gz, raw SHA-256 `aeaf109f5706849b6ec01b975f15ec9bdbb90fa046205ade2afe6898fb35b0c1`, `table[256][256]` topic->[expert_ids] O(1) lookup, 193 shards 90.19 additional per_shard (17406/193). It carries the memory and the MAP that shapes the next decision. It is not a notebook. A notebook sits beside the work. A brain DVD is loaded and changes what happens next. **RECURSIVE SELF-REWRITING DATA ONLY by design.**
 
 * **The .gguf is the mouth inside diary:** Qwen2-VL 7B example, 12.8GB active 49B 3.2% from 400GB config 250*1.6GB reference. a-Shell cannot load .gguf. A DVD is **RECURSIVE SELF-REWRITING DATA ONLY.**  — It is DATA ONLY until it is played — no runtime. GGUF is the mouth inside diary, not separate from diary. Diary uses mouth. It turns what diary retrieves into words. Hash to be provided from laptop in V26.
 
@@ -132,7 +133,8 @@ Decoding it produces the local raw representation:
 | UTF-8 errors | `0` |
 | Compressed bytes | `19,785,162` = 19.785162 MB decimal, my display: 19.78 MB |
 | Uncompressed bytes | `1,147,108,255` = 1.147108255 GB decimal, approximately 1.15 GB |
-| Gzip SHA-256 | aeaf109f5706849b6ec01b975f15ec9bdbb90fa046205ade2afe6898fb35b0c1 |
+| Raw SHA-256 | aeaf109f5706849b6ec01b975f15ec9bdbb90fa046205ade2afe6898fb35b0c1 |
+| Gzip SHA-256 | 26a4787739570e52879e0f9985bb1bc2601daa61df612ca1b08f2682860b9c07 |
 
 ```
 Compressed:   19.785162 MB decimal, my display: 19.78 MB
@@ -674,7 +676,7 @@ Text remains data during loading. `open(b.yoihen,'a')` is shorthand, actual uses
 
 My capture provenance is self-reported. I have not supplied a complete independently checkable capture-time attestation chain for the public records. My separately produced reports are useful evidence of what I recorded, but they are not an independent witness to a screenshot event.
 
-That is a limitation I state directly. I do not confuse a later hash or CI result with a device-side capture signature. Gzip SHA-256 `aeaf109f5706849b6ec01b975f15ec9bdbb90fa046205ade2afe6898fb35b0c1` verifies committed bytes, not capture event.
+That is a limitation I state directly. I do not confuse a later hash or CI result with a device-side capture signature. Raw SHA-256 `aeaf109f5706849b6ec01b975f15ec9bdbb90fa046205ade2afe6898fb35b0c1` (gzip SHA-256 `26a4787739570e52879e0f9985bb1bc2601daa61df612ca1b08f2682860b9c07`) verifies committed bytes, not capture event.
 
 ### My detailed documents
 
@@ -688,7 +690,7 @@ That is a limitation I state directly. I do not confuse a later hash or CI resul
 | `SECURITY.md` | Reporting routes, trust boundaries, and incident guidance — Quantum Sync = coherence fidelity check C_l1(rho) and F(rho_diary,rho_brain)=1.0, Blockchain Audit = audit outside agent write authority, three-tier Kill Switch = Pause/Isolate-revoke/Quarantine-recover outside .gguf mouth control, governed by private core, 5000 cve kali chains OFF by router [151,152,153,154,101,26,201,226], self_possess disabled, replication disabled, self-update disabled, tools allowlisted, dataset text passed to eval/exec forbidden |
 | `CONTRIBUTING.md` | Contribution expectations and source permissions |
 
-**This README is the heart of my project.** Those documents carry the detailed boundaries. They must remain consistent with the actual released bytes and current code — 500,002 lines = 348,722 four-field + 151,280 hit lines, 19,785,162 gz / 1,147,108,255 raw, 0 invalid, 0 UTF-8 errors, SHA-256 aeaf109f5706849b6ec01b975f15ec9bdbb90fa046205ade2afe6898fb35b0c1.
+**This README is the heart of my project.** Those documents carry the detailed boundaries. They must remain consistent with the actual released bytes and current code — 500,002 lines = 348,722 four-field + 151,280 hit lines, 19,785,162 gz / 1,147,108,255 raw, 0 invalid, 0 UTF-8 errors, raw SHA-256 aeaf109f5706849b6ec01b975f15ec9bdbb90fa046205ade2afe6898fb35b0c1.
 
 ## 9. Verify my actual release
 
@@ -710,10 +712,16 @@ GitHub Actions verified my committed V25 archive: 500,002 total lines, comprisin
 
 My compressed archive is `19.785162 MB` decimal; my project display is `19.78 MB` by truncation. The raw representation is approximately `1.15 GB` decimal.
 
-My published gzip SHA-256 is:
+My published raw SHA-256 is:
 
 ```text
 aeaf109f5706849b6ec01b975f15ec9bdbb90fa046205ade2afe6898fb35b0c1
+```
+
+My published gzip SHA-256 is:
+
+```text
+26a4787739570e52879e0f9985bb1bc2601daa61df612ca1b08f2682860b9c07
 ```
 
 I check the actual-dataset job, not merely the fixture jobs. The workflow is [`.github/workflows/ci.yml`](.github/workflows/ci.yml). Its archive result is separate from capture provenance, payload removal, benchmark reproduction, or model training.
@@ -898,7 +906,8 @@ python scripts/verify.py \
   --expected-gz-bytes 19785162 \
   --expected-lines 500002 \
   --expected-four-field-records 348722 \
-  --expected-gz-sha256 aeaf109f5706849b6ec01b975f15ec9bdbb90fa046205ade2afe6898fb35b0c1 \
+  --expected-raw-sha256 aeaf109f5706849b6ec01b975f15ec9bdbb90fa046205ade2afe6898fb35b0c1 \
+  --expected-gz-sha256 26a4787739570e52879e0f9985bb1bc2601daa61df612ca1b08f2682860b9c07 \
   --report local_verification.json
 ```
 
@@ -940,7 +949,7 @@ python examples/inspect_topic.py \
   --input examples/proof_sample.yoihen \
   --topic chrome_browse_news_0
 ```
-* My example inspector is a four-field inspection path, not a substitute for the mixed-line archive verifier. Verifier counts 500002 = 348722 four-field vision_ref|DOM|action|reasoning + 151280 no-pipe hit lines, 0 invalid, 0 UTF-8 errors, 19785162 gz / 1147108255 raw, SHA-256 aeaf109f5706849b6ec01b975f15ec9bdbb90fa046205ade2afe6898fb35b0c1. Four-field inspector ignores hit lines.
+* My example inspector is a four-field inspection path, not a substitute for the mixed-line archive verifier. Verifier counts 500002 = 348722 four-field vision_ref|DOM|action|reasoning + 151280 no-pipe hit lines, 0 invalid, 0 UTF-8 errors, 19785162 gz / 1147108255 raw, raw SHA-256 aeaf109f5706849b6ec01b975f15ec9bdbb90fa046205ade2afe6898fb35b0c1. Four-field inspector ignores hit lines.
 
 ### Convert compatible examples without pretending to convert the whole archive
 For a small generic JSONL example:
@@ -1021,7 +1030,7 @@ Source experience -- 11051 self_rewrite world_model beyond_asi principle_806861 
 
 **I keep the boundaries explicit:**
 
-- My archive CI verifies file consistency -- 500002 = 348722 four-field + 151280 hit lines, 19785162 gz / 1147108255 raw, 0 invalid, 0 UTF-8 errors, SHA-256 aeaf109f5706849b6ec01b975f15ec9bdbb90fa046205ade2afe6898fb35b0c1 -- not an independently witnessed capture or the 369-task benchmark.
+- My archive CI verifies file consistency -- 500002 = 348722 four-field + 151280 hit lines, 19785162 gz / 1147108255 raw, 0 invalid, 0 UTF-8 errors, raw SHA-256 aeaf109f5706849b6ec01b975f15ec9bdbb90fa046205ade2afe6898fb35b0c1 -- not an independently witnessed capture or the 369-task benchmark.
 - My capture provenance is self-reported unless I publish an actual external attestation for a specific event.
 - My REAL labels are scoring classifications -- 71067 / 71607 = 99.245884% REAL assigned during scoring, not certificates of captured origin.
 - My self-update records are learning material -- 11051 self_rewrite + 2406 self_possess + 10000 DMI_3_layers + 5000 tool_use = collection description, not proof of 11051 successful autonomous rewrites.
@@ -1051,8 +1060,10 @@ workflow in Imphal, Manipur, offline and without a GPU.
 Verified archive profile: 500002 total lines; 348722 four-field records vision_ref|DOM|action|reasoning; 151280 no-pipe hit lines; 1147108255 raw bytes 1.147108255 GB decimal -- approximately 1.15 GB; 19785162 gzip bytes 19.785162 MB decimal -- my display: 19.78 MB; zero invalid records and UTF-8 errors under the declared verifier profile.
 
 ```
-Gzip SHA-256:
+Raw SHA-256:
 aeaf109f5706849b6ec01b975f15ec9bdbb90fa046205ade2afe6898fb35b0c1
+Gzip SHA-256:
+26a4787739570e52879e0f9985bb1bc2601daa61df612ca1b08f2682860b9c07
 ```
 
 Recorded benchmark outcome: 367/369, approximately 99.46% on 369 tasks in report. Disclosed extended tasks: 42 chrome_bookmark_42 FALSE bookmark fetch failure timeout + 317 PowerBI FALSE tool crash = 10/12 = 83.33% PASS on 12 disclosed including new. Historical label: 99.5%+ BEYOND. Recorded scoring population: 71067 labeled REAL out of 71607 total 99.245884% assigned during scoring.
