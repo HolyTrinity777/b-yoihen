@@ -163,7 +163,7 @@ def main(argv=None):
     parser.add_argument("--root", type=Path, default=ROOT)
     parser.add_argument("--input", type=Path)
     parser.add_argument("--output-dir", type=Path)
-    parser.add_argument("--release-id", default="V25 500002 BEYOND â DATA ONLY")
+    parser.add_argument("--release-id", default="V25 500002 BEYOND - DATA ONLY")
     parser.add_argument("--expected-records", type=positive, default=500002)
     parser.add_argument("--expected-raw-bytes", type=positive, default=1147108255)
     parser.add_argument("--expected-gz-bytes", type=positive, default=19785162)
